@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "nome": "Notebook Samsung Book4",
+        "preco": 3900
+    },
+    {
+        "id": 2,
+        "nome": "Acer Nitro V 15",
+        "preco": 4000
+    },
+    {
+        "id": 3,
+        "nome": "Teclado mecanico",
+        "preco": 250
+    }
+]
